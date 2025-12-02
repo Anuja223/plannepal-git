@@ -1,0 +1,13 @@
+header{
+background-color: #098F33;
+position: relative;
+.logo{
+    position: absolute;
+    border: 5px solid $secondary-color;
+    top: 0px;
+    width: 150px;
+    height: fit-content;
+    border-top: none;
+    z-index: 1;
+}
+}
